@@ -171,6 +171,14 @@
   }
   .plink:hover{border-color:var(--acc);}
 
+  .logcap{font-size:14px; color:var(--mut2); margin-top:16px;}
+  .log{
+    font-family:"JetBrains Mono",ui-monospace,monospace; font-size:12.5px; line-height:1.9;
+    background:var(--card2); border:1px solid var(--line); border-left:3px solid var(--acc);
+    border-radius:10px; padding:14px 16px; margin:8px 0 0; overflow-x:auto;
+    color:var(--mut); white-space:pre;
+  }
+
   /* skills */
   .skillGrid{display:grid; grid-template-columns:repeat(auto-fit,minmax(255px,1fr)); gap:18px;}
   .skillCard{background:var(--card); border:1px solid var(--line); border-radius:16px; padding:22px 24px;}
@@ -251,7 +259,7 @@
       <p class="eyebrow mono" data-en="Fullstack Developer" data-id="Fullstack Developer">Fullstack Developer</p>
       <h1>Adithya Philip<br>Jona Putra Silaban</h1>
       <p class="role" data-en="Fullstack Developer &amp; Database Teaching Assistant" data-id="Fullstack Developer &amp; Asisten Praktikum Basis Data">Fullstack Developer &amp; Database Teaching Assistant</p>
-      <p class="bio" data-en="Information Systems undergraduate at Institut Teknologi Del. I build web applications end to end — React and Next.js with TypeScript on the front, Go and Laravel REST APIs on the back, PostgreSQL underneath. I care about clean boundaries, readable code, and data I can defend." data-id="Mahasiswa Sistem Informasi di Institut Teknologi Del. Saya membangun aplikasi web dari ujung ke ujung — React dan Next.js dengan TypeScript di sisi depan, REST API Go dan Laravel di sisi belakang, PostgreSQL di bawahnya. Saya peduli pada batas arsitektur yang rapi, kode yang mudah dibaca, dan data yang bisa dipertanggungjawabkan.">Information Systems undergraduate at Institut Teknologi Del. I build web applications end to end — React and Next.js with TypeScript on the front, Go and Laravel REST APIs on the back, PostgreSQL underneath. I care about clean boundaries, readable code, and data I can defend.</p>
+      <p class="bio" data-en="Third semester, Information Systems at Institut Teknologi Del. Right now that means Go and Next.js for SIMPRO, the system my study program runs on, and SQL labs for 97 students as the Database teaching assistant. I write the API, the interface, and the database under both." data-id="Semester tiga, Sistem Informasi, Institut Teknologi Del. Sekarang itu berarti Go dan Next.js untuk SIMPRO, sistem yang dipakai program studi saya, dan praktikum SQL untuk 97 mahasiswa sebagai Asisten Praktikum Basis Data. Saya menulis API, antarmukanya, dan basis data di bawah keduanya.">Third semester, Information Systems at Institut Teknologi Del. Right now that means Go and Next.js for SIMPRO, the system my study program runs on, and SQL labs for 97 students as the Database teaching assistant. I write the API, the interface, and the database under both.</p>
       <div class="btns">
         <a class="btn pri" href="mailto:adithyasilaban@gmail.com">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6.5h18v11H3z"/><path d="m3 7 9 6 9-6"/></svg>
@@ -279,17 +287,17 @@
 <!-- EDUCATION -->
 <section id="education" class="bandTop">
   <div class="wrap">
-    <div class="secHead rev">
+    <div class="secHead">
       <h2 data-en="Education" data-id="Pendidikan">Education</h2>
       <span class="n mono">01</span>
     </div>
     <div class="cards2">
-      <div class="card rev">
+      <div class="card">
         <h3>Institut Teknologi Del</h3>
         <p class="when mono">2024 — 2028 (expected)</p>
         <p class="what" data-en="Bachelor of Information Systems · GPA 3.56 / 4.00. Database Teaching Assistant since January 2026." data-id="Sarjana Sistem Informasi · IPK 3.56 / 4.00. Asisten Praktikum Basis Data sejak Januari 2026.">Bachelor of Information Systems · GPA 3.56 / 4.00. Database Teaching Assistant since January 2026.</p>
       </div>
-      <div class="card rev">
+      <div class="card">
         <h3>SMAN 1 Siborongborong</h3>
         <p class="when mono">2021 — 2024</p>
         <p class="what" data-en="High school diploma — Science and Mathematics major." data-id="Ijazah SMA — jurusan IPA (Matematika dan Sains).">High school diploma — Science and Mathematics major.</p>
@@ -301,12 +309,12 @@
 <!-- WORK -->
 <section id="work" class="bandTop">
   <div class="wrap">
-    <div class="secHead rev">
+    <div class="secHead">
       <h2 data-en="Selected Work" data-id="Karya Pilihan">Selected Work</h2>
       <span class="n mono">02</span>
     </div>
 
-    <div class="tabs rev">
+    <div class="tabs">
       <button class="tab on" data-p="p1" data-en="Projects" data-id="Proyek">Projects</button>
       <button class="tab" data-p="p2" data-en="Experience" data-id="Pengalaman">Experience</button>
       <button class="tab" data-p="p3" data-en="Leadership &amp; Awards" data-id="Organisasi &amp; Penghargaan">Leadership &amp; Awards</button>
@@ -316,7 +324,7 @@
     <!-- PROJECTS -->
     <div class="panel on" id="p1">
 
-      <article class="proj rev">
+      <article class="proj">
         <div class="projTop">
           <div>
             <h3>SIMPRO</h3>
@@ -335,7 +343,7 @@
         <a class="plink" href="https://github.com/AdithyaSilaban/PPW_SIMPRO_PROJECT" target="_blank" rel="noopener">github.com/AdithyaSilaban/PPW_SIMPRO_PROJECT →</a>
       </article>
 
-      <article class="proj rev">
+      <article class="proj">
         <div class="projTop">
           <div>
             <h3>BATAKGO</h3>
@@ -360,7 +368,7 @@
         <a class="plink" href="https://github.com/AdithyaSilaban/BATAKGO" target="_blank" rel="noopener">github.com/AdithyaSilaban/BATAKGO →</a>
       </article>
 
-      <article class="proj rev">
+      <article class="proj">
         <div class="projTop">
           <div>
             <h3>SIPUS-Del</h3>
@@ -371,6 +379,12 @@
         <p class="d" data-en="A library system in Laravel 11 for catalogue, categories, borrowing and returning. The interesting work was not the forms — it was reading the query log and finding the page asking the same question over and over." data-id="Sistem perpustakaan dengan Laravel 11 untuk katalog, kategori, peminjaman, dan pengembalian. Bagian menariknya bukan formulirnya — melainkan membaca query log dan menemukan halaman yang menanyakan hal sama berulang kali.">A library system in Laravel 11 for catalogue, categories, borrowing and returning. The interesting work was not the forms — it was reading the query log and finding the page asking the same question over and over.</p>
         <ul class="bul">
           <li data-en="Cut the catalogue page from 12 SQL queries to 3 with Eloquent eager loading, verified by a logged query audit rather than guessed." data-id="Memangkas halaman katalog dari 12 kueri SQL menjadi 3 dengan eager loading Eloquent, dibuktikan lewat audit query log, bukan tebakan.">Cut the catalogue page from 12 SQL queries to 3 with Eloquent eager loading, verified by a logged query audit rather than guessed.</li>
+        </ul>
+        <p class="logcap" data-en="The catalogue page, after the fix, straight from the application log:" data-id="Halaman katalog setelah diperbaiki, langsung dari log aplikasi:">The catalogue page, after the fix, straight from the application log:</p>
+        <pre class="log">[SQL AUDIT] (0.42 ms) select count(*) as "aggregate" from "bukus"
+[SQL AUDIT] (0.55 ms) select * from "bukus" order by "created_at" desc limit 10 offset 0
+[SQL AUDIT] (0.39 ms) select * from "kategoris" where "kategoris"."id" in (1, 2, 4, 5)</pre>
+        <ul class="bul">
           <li data-en="ACID transactions with row locking so two people borrowing the last copy cannot both succeed; referential integrity enforced on delete." data-id="Transaksi ACID dengan row locking agar dua orang yang meminjam salinan terakhir tidak sama-sama berhasil; integritas referensial ditegakkan saat penghapusan.">ACID transactions with row locking so two people borrowing the last copy cannot both succeed; referential integrity enforced on delete.</li>
           <li data-en="Seven RESTful resource actions per model, server-side validation, CSRF protection, XSS escaping and mass-assignment guards." data-id="Tujuh aksi resource RESTful per model, validasi sisi server, proteksi CSRF, escaping XSS, dan penjagaan mass-assignment.">Seven RESTful resource actions per model, server-side validation, CSRF protection, XSS escaping and mass-assignment guards.</li>
           <li data-en="A versioned API of 13 token-authenticated endpoints plus a SOAP/WSDL clearance check, documented with OpenAPI and Postman." data-id="API berversi dengan 13 endpoint berautentikasi token plus pemeriksaan clearance SOAP/WSDL, didokumentasikan dengan OpenAPI dan Postman.">A versioned API of 13 token-authenticated endpoints plus a SOAP/WSDL clearance check, documented with OpenAPI and Postman.</li>
@@ -379,7 +393,7 @@
         <a class="plink" href="https://github.com/AdithyaSilaban/SIPUS-DEL" target="_blank" rel="noopener">github.com/AdithyaSilaban/SIPUS-DEL →</a>
       </article>
 
-      <article class="proj rev">
+      <article class="proj">
         <div class="projTop">
           <div>
             <h3 data-en="DynamoDB vs Redis for AI Workloads" data-id="DynamoDB vs Redis untuk Beban Kerja AI">DynamoDB vs Redis for AI Workloads</h3>
@@ -400,7 +414,7 @@
 
     <!-- EXPERIENCE -->
     <div class="panel" id="p2">
-      <article class="proj rev">
+      <article class="proj">
         <div class="projTop">
           <div>
             <h3 data-en="Database Teaching Assistant" data-id="Asisten Praktikum Basis Data">Database Teaching Assistant</h3>
@@ -416,7 +430,7 @@
         <div class="tags"><span class="tag">SQL Server</span><span class="tag">Normalization</span><span class="tag">Indexing</span><span class="tag">Execution Plans</span></div>
       </article>
 
-      <article class="proj rev">
+      <article class="proj">
         <div class="projTop">
           <div>
             <h3 data-en="Information Systems Matriculation Assistant" data-id="Asisten Matrikulasi Sistem Informasi">Information Systems Matriculation Assistant</h3>
@@ -434,22 +448,22 @@
     <!-- LEADERSHIP -->
     <div class="panel" id="p3">
       <div class="cards2">
-        <div class="card rev">
+        <div class="card">
           <h3 data-en="Head of Committee — Kaderisasi HIMSI" data-id="Ketua Panitia — Kaderisasi HIMSI">Head of Committee — Kaderisasi HIMSI</h3>
           <p class="when mono">Jan 2026</p>
           <p class="what" data-en="Led a 20-member committee running a one-week leadership and cadre formation program for 59 participants, owning timelines, division workflows and logistics." data-id="Memimpin panitia 20 orang menjalankan program kaderisasi dan kepemimpinan sepekan untuk 59 peserta, mengelola linimasa, alur kerja divisi, dan logistik.">Led a 20-member committee running a one-week leadership and cadre formation program for 59 participants, owning timelines, division workflows and logistics.</p>
         </div>
-        <div class="card rev">
+        <div class="card">
           <h3 data-en="Education Division — HIMSI" data-id="Divisi Pendidikan — HIMSI">Education Division — HIMSI</h3>
           <p class="when mono">Nov 2025 — present</p>
           <p class="what" data-en="Co-organized student educational programs and a campus business case competition." data-id="Turut menyelenggarakan program edukasi mahasiswa dan kompetisi business case kampus.">Co-organized student educational programs and a campus business case competition.</p>
         </div>
-        <div class="card rev">
+        <div class="card">
           <h3 data-en="Merit Scholarship (Beasiswa Prestasi)" data-id="Beasiswa Prestasi">Merit Scholarship (Beasiswa Prestasi)</h3>
           <p class="when mono">2025</p>
           <p class="what" data-en="Awarded by Institut Teknologi Del for academic achievement in Semester 3." data-id="Diberikan oleh Institut Teknologi Del atas prestasi akademik pada Semester 3.">Awarded by Institut Teknologi Del for academic achievement in Semester 3.</p>
         </div>
-        <div class="card rev">
+        <div class="card">
           <h3>UINIC 8.0</h3>
           <p class="when mono">Nov 2026</p>
           <p class="what" data-en="Team lead for BATAKGO in the national web development competition hosted by HMPS Informatika, UIN Sunan Kalijaga Yogyakarta." data-id="Ketua tim BATAKGO pada kompetisi web development nasional yang diselenggarakan HMPS Informatika, UIN Sunan Kalijaga Yogyakarta.">Team lead for BATAKGO in the national web development competition hosted by HMPS Informatika, UIN Sunan Kalijaga Yogyakarta.</p>
@@ -460,17 +474,17 @@
     <!-- CERTIFICATIONS -->
     <div class="panel" id="p4">
       <div class="cards2">
-        <div class="card rev">
+        <div class="card">
           <h3>AWS Academy Graduate</h3>
           <p class="when mono">2026</p>
           <p class="what">Generative AI Foundations</p>
         </div>
-        <div class="card rev">
+        <div class="card">
           <h3>Fundamentals of Data Science</h3>
           <p class="when mono">2026</p>
           <p class="what">Dicoding Indonesia</p>
         </div>
-        <div class="card rev">
+        <div class="card">
           <h3>Fundamentals of AI</h3>
           <p class="when mono">2025</p>
           <p class="what">Dicoding Indonesia</p>
@@ -484,24 +498,24 @@
 <!-- SKILLS -->
 <section id="skills" class="bandTop">
   <div class="wrap">
-    <div class="secHead rev">
+    <div class="secHead">
       <h2 data-en="Skills" data-id="Keahlian">Skills</h2>
       <span class="n mono">03</span>
     </div>
     <div class="skillGrid">
-      <div class="skillCard rev">
+      <div class="skillCard">
         <h4 data-en="Frontend" data-id="Frontend">Frontend</h4>
         <div class="tags"><span class="tag">React 19</span><span class="tag">Next.js 16</span><span class="tag">TypeScript</span><span class="tag">Tailwind CSS 4</span><span class="tag">Vite</span><span class="tag">Recharts</span><span class="tag">Bootstrap 5</span></div>
       </div>
-      <div class="skillCard rev">
+      <div class="skillCard">
         <h4 data-en="Backend &amp; APIs" data-id="Backend &amp; API">Backend &amp; APIs</h4>
         <div class="tags"><span class="tag">Go · Gin</span><span class="tag">Laravel 11/13</span><span class="tag">PHP 8.2</span><span class="tag">Node.js</span><span class="tag">Python</span><span class="tag">REST</span><span class="tag">JWT · RBAC</span><span class="tag">OpenAPI</span><span class="tag">SOAP/WSDL</span></div>
       </div>
-      <div class="skillCard rev">
+      <div class="skillCard">
         <h4 data-en="Databases" data-id="Basis Data">Databases</h4>
         <div class="tags"><span class="tag">PostgreSQL</span><span class="tag">Supabase · RLS</span><span class="tag">MySQL</span><span class="tag">SQL Server</span><span class="tag">SQLite</span><span class="tag">Redis</span><span class="tag">DynamoDB</span></div>
       </div>
-      <div class="skillCard rev">
+      <div class="skillCard">
         <h4 data-en="Tools &amp; Practice" data-id="Perkakas &amp; Praktik">Tools &amp; Practice</h4>
         <div class="tags"><span class="tag">Git · GitHub</span><span class="tag">Docker Compose</span><span class="tag">PHPUnit</span><span class="tag">Vitest</span><span class="tag">ESLint</span><span class="tag">Postman</span><span class="tag">Trello</span><span class="tag">Figma</span></div>
       </div>
@@ -512,7 +526,7 @@
 <!-- CONTACT -->
 <section id="contact" class="bandTop">
   <div class="wrap">
-    <div class="contact rev">
+    <div class="contact">
       <p class="eyebrow mono" data-en="Reach me out" data-id="Hubungi saya">Reach me out</p>
       <h2 style="margin-top:14px" data-en="Let's build something I can be held to." data-id="Mari bangun sesuatu yang bisa saya pertanggungjawabkan.">Let's build something I can be held to.</h2>
       <p data-en="Available onsite for the Semester Genap 2026/2027 internship period, and happy to walk through any repository here line by line." data-id="Tersedia untuk magang luring periode Semester Genap 2026/2027, dan dengan senang hati menelusuri repositori mana pun di sini baris demi baris.">Available onsite for the Semester Genap 2026/2027 internship period, and happy to walk through any repository here line by line.</p>
