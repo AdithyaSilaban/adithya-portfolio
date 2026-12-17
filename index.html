@@ -11,13 +11,13 @@
 <style>
   :root{
     --bg:#0A0A0C; --bg2:#101014; --card:#141419; --card2:#17171D;
-    --line:#26262E; --fg:#ECECEF; --mut:#9A9AA6; --mut2:#73737F;
+    --line:#1E1E25; --fg:#ECECEF; --mut:#9A9AA6; --mut2:#73737F;
     --acc:#8FD4E8; --acc2:#A9AADF; --accInk:#06222B;
     --shadow:0 18px 50px rgba(0,0,0,.45);
   }
   html[data-theme="light"]{
     --bg:#F3F3EF; --bg2:#EDEDE7; --card:#FFFFFF; --card2:#FAFAF7;
-    --line:#DFDFD6; --fg:#15151A; --mut:#55555F; --mut2:#76767F;
+    --line:#E4E4DC; --fg:#15151A; --mut:#55555F; --mut2:#76767F;
     --acc:#1F7E96; --acc2:#5758A6; --accInk:#FFFFFF;
     --shadow:0 14px 40px rgba(30,30,20,.10);
   }
@@ -48,8 +48,8 @@
   .nav{display:flex; align-items:center; gap:18px; height:64px;}
   .brand{display:flex; align-items:center; gap:10px; font-family:Montserrat; font-weight:800; letter-spacing:.06em; font-size:14px; text-decoration:none;}
   .mark{
-    width:30px; height:30px; border-radius:9px; display:grid; place-items:center;
-    background:linear-gradient(135deg,var(--acc),var(--acc2)); color:var(--accInk);
+    width:30px; height:30px; border-radius:8px; display:grid; place-items:center;
+    background:var(--acc); color:var(--accInk);
     font-size:13px; font-weight:800; letter-spacing:0;
   }
   .links{display:flex; gap:22px; margin-left:auto;}
@@ -59,14 +59,14 @@
   }
   .links a:hover{color:var(--fg); border-color:var(--acc);}
   .ctrls{display:flex; gap:8px; align-items:center; margin-left:18px;}
-  .seg{display:flex; border:1px solid var(--line); border-radius:9px; overflow:hidden; background:var(--card);}
+  .seg{display:flex; border:1px solid var(--line); border-radius:8px; overflow:hidden; background:var(--card);}
   .seg button{
     border:0; background:transparent; color:var(--mut); cursor:pointer;
     font:600 12px/1 Inter,sans-serif; padding:8px 11px; transition:.2s;
   }
   .seg button.on{background:var(--fg); color:var(--bg);}
   .icobtn{
-    width:34px; height:34px; border-radius:9px; border:1px solid var(--line);
+    width:34px; height:34px; border-radius:8px; border:1px solid var(--line);
     background:var(--card); color:var(--fg); cursor:pointer; display:grid; place-items:center;
     transition:.2s;
   }
@@ -75,26 +75,12 @@
   .burger{display:none;}
 
   /* ---------- hero ---------- */
-  .hero{padding:72px 0 64px; position:relative; overflow:hidden;}
-  .glow{
-    position:absolute; width:620px; height:620px; border-radius:50%;
-    background:radial-gradient(circle, color-mix(in srgb,var(--acc2) 34%, transparent), transparent 66%);
-    top:-230px; right:-170px; pointer-events:none; filter:blur(10px);
-  }
-  .glow2{
-    position:absolute; width:460px; height:460px; border-radius:50%;
-    background:radial-gradient(circle, color-mix(in srgb,var(--acc) 26%, transparent), transparent 68%);
-    bottom:-220px; left:-150px; pointer-events:none; filter:blur(10px);
-  }
+  .hero{padding:88px 0 84px; position:relative; overflow:hidden;}
   .heroGrid{display:grid; grid-template-columns:330px 1fr; gap:56px; align-items:center; position:relative;}
   .shot{position:relative;}
   .shot img{
     width:100%; aspect-ratio:3/4; object-fit:cover; display:block;
-    border-radius:22px; border:1px solid var(--line); box-shadow:var(--shadow);
-  }
-  .shot::after{
-    content:""; position:absolute; inset:-14px; border-radius:30px; z-index:-1;
-    background:linear-gradient(140deg,var(--acc),var(--acc2)); opacity:.5; filter:blur(26px);
+    border-radius:12px; border:1px solid var(--line);
   }
   .eyebrow{font-size:12px; letter-spacing:.22em; color:var(--acc); font-weight:500; text-transform:uppercase;}
   h1{font-size:clamp(34px,5.1vw,58px); font-weight:800; margin:14px 0 10px;}
@@ -103,36 +89,35 @@
   .btns{display:flex; gap:12px; margin-top:26px; flex-wrap:wrap;}
   .btn{
     display:inline-flex; align-items:center; gap:9px; text-decoration:none;
-    padding:12px 20px; border-radius:11px; font-size:14.5px; font-weight:600;
+    padding:12px 20px; border-radius:8px; font-size:14.5px; font-weight:600;
     border:1px solid var(--line); background:var(--card); color:var(--fg);
-    transition:transform .18s ease, border-color .2s, background .2s;
+    transition:border-color .2s, background .2s;
   }
-  .btn:hover{transform:translateY(-2px); border-color:var(--acc);}
-  .btn.pri{background:linear-gradient(135deg,var(--acc),var(--acc2)); color:var(--accInk); border-color:transparent;}
+  .btn:hover{border-color:var(--acc);}
+  .btn.pri{background:var(--acc); color:var(--accInk); border-color:var(--acc);}
   .btn svg{width:16px; height:16px;}
   .stats{display:flex; gap:34px; margin-top:34px; flex-wrap:wrap;}
   .stat b{display:block; font-family:Montserrat; font-size:30px; font-weight:800; letter-spacing:-.03em;}
   .stat span{font-size:13px; color:var(--mut2);}
 
   /* ---------- sections ---------- */
-  section{padding:68px 0;}
-  .secHead{display:flex; align-items:baseline; gap:16px; margin-bottom:30px; flex-wrap:wrap;}
+  section{padding:92px 0;}
+  .secHead{display:flex; align-items:baseline; gap:16px; margin-bottom:38px; flex-wrap:wrap;}
   .secHead h2{font-size:clamp(24px,3.3vw,34px); font-weight:800;}
-  .secHead .n{font-size:12px; letter-spacing:.2em; color:var(--mut2);}
   .bandTop{border-top:1px solid var(--line);}
 
-  .cards2{display:grid; grid-template-columns:repeat(auto-fit,minmax(300px,1fr)); gap:18px;}
+  .cards2{display:grid; grid-template-columns:repeat(auto-fit,minmax(300px,1fr)); gap:20px;}
   .card{
-    background:var(--card); border:1px solid var(--line); border-radius:16px; padding:22px 24px;
-    transition:transform .2s ease, border-color .2s;
+    background:var(--card); border:1px solid var(--line); border-radius:12px; padding:24px 26px;
+    transition:border-color .2s;
   }
-  .card:hover{transform:translateY(-3px); border-color:color-mix(in srgb,var(--acc) 55%, var(--line));}
+  .card:hover{border-color:color-mix(in srgb,var(--acc) 45%, var(--line));}
   .card h3{font-size:18px; font-weight:700;}
   .card .when{font-size:12.5px; color:var(--acc); margin-top:5px; font-weight:500;}
   .card .what{font-size:14.5px; color:var(--mut); margin-top:9px;}
 
   /* tabs */
-  .tabs{display:flex; gap:8px; flex-wrap:wrap; margin-bottom:26px;}
+  .tabs{display:flex; gap:8px; flex-wrap:wrap; margin-bottom:34px;}
   .tab{
     border:1px solid var(--line); background:var(--card); color:var(--mut);
     border-radius:999px; padding:9px 17px; font:600 13.5px/1 Inter,sans-serif; cursor:pointer; transition:.2s;
@@ -143,8 +128,8 @@
   .panel.on{display:block;}
 
   .proj{
-    background:var(--card); border:1px solid var(--line); border-radius:18px;
-    padding:26px 28px; margin-bottom:18px;
+    background:var(--card); border:1px solid var(--line); border-radius:12px;
+    padding:30px 32px; margin-bottom:20px;
   }
   .projTop{display:flex; gap:14px; align-items:flex-start; flex-wrap:wrap;}
   .proj h3{font-size:21px; font-weight:800;}
@@ -160,10 +145,10 @@
   .tags{display:flex; gap:8px; flex-wrap:wrap; margin-top:16px;}
   .tag{
     font:500 12px/1 "JetBrains Mono",monospace; color:var(--mut);
-    background:var(--card2); border:1px solid var(--line); border-radius:7px; padding:7px 10px;
+    border:1px solid var(--line); border-radius:6px; padding:7px 10px;
   }
   .shots{display:grid; grid-template-columns:repeat(auto-fit,minmax(210px,1fr)); gap:12px; margin-top:18px;}
-  .shots img{width:100%; aspect-ratio:16/10; object-fit:cover; border-radius:11px; border:1px solid var(--line); display:block;}
+  .shots img{width:100%; aspect-ratio:16/10; object-fit:cover; border-radius:10px; border:1px solid var(--line); display:block;}
   .plink{
     display:inline-flex; align-items:center; gap:7px; margin-top:16px; margin-right:16px;
     font:500 13px/1 "JetBrains Mono",monospace; color:var(--acc); text-decoration:none;
@@ -174,21 +159,21 @@
   .logcap{font-size:14px; color:var(--mut2); margin-top:16px;}
   .log{
     font-family:"JetBrains Mono",ui-monospace,monospace; font-size:12.5px; line-height:1.9;
-    background:var(--card2); border:1px solid var(--line); border-left:3px solid var(--acc);
-    border-radius:10px; padding:14px 16px; margin:8px 0 0; overflow-x:auto;
+    background:var(--card2); border:1px solid var(--line); border-left:2px solid var(--acc);
+    border-radius:10px; padding:16px 18px; margin:8px 0 0; overflow-x:auto;
     color:var(--mut); white-space:pre;
   }
 
   /* skills */
-  .skillGrid{display:grid; grid-template-columns:repeat(auto-fit,minmax(255px,1fr)); gap:18px;}
-  .skillCard{background:var(--card); border:1px solid var(--line); border-radius:16px; padding:22px 24px;}
+  .skillGrid{display:grid; grid-template-columns:repeat(auto-fit,minmax(255px,1fr)); gap:20px;}
+  .skillCard{background:var(--card); border:1px solid var(--line); border-radius:12px; padding:24px 26px;}
   .skillCard h4{font-size:12px; letter-spacing:.18em; color:var(--acc); text-transform:uppercase; font-weight:700;}
   .skillCard .tags{margin-top:14px;}
 
   /* contact */
   .contact{
-    background:var(--card); border:1px solid var(--line); border-radius:22px;
-    padding:46px 40px; text-align:center;
+    background:var(--card); border:1px solid var(--line); border-radius:12px;
+    padding:52px 40px; text-align:center;
   }
   .contact h2{font-size:clamp(26px,4vw,40px); font-weight:800;}
   .contact p{color:var(--mut); margin-top:12px;}
@@ -250,7 +235,6 @@
 
 <!-- HERO -->
 <section class="hero">
-  <div class="glow"></div><div class="glow2"></div>
   <div class="wrap heroGrid">
     <div class="shot rev">
       <img src="img/adithya.jpg" alt="Adithya Silaban smiling in an Institut Teknologi Del blazer on the campus lawn">
@@ -289,7 +273,6 @@
   <div class="wrap">
     <div class="secHead">
       <h2 data-en="Education" data-id="Pendidikan">Education</h2>
-      <span class="n mono">01</span>
     </div>
     <div class="cards2">
       <div class="card">
@@ -311,7 +294,6 @@
   <div class="wrap">
     <div class="secHead">
       <h2 data-en="Selected Work" data-id="Karya Pilihan">Selected Work</h2>
-      <span class="n mono">02</span>
     </div>
 
     <div class="tabs">
@@ -500,7 +482,6 @@
   <div class="wrap">
     <div class="secHead">
       <h2 data-en="Skills" data-id="Keahlian">Skills</h2>
-      <span class="n mono">03</span>
     </div>
     <div class="skillGrid">
       <div class="skillCard">
