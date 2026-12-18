@@ -153,6 +153,8 @@
   .cert img{width:100%; display:block; border:1px solid var(--line); border-radius:10px;}
   .cert figcaption{font-size:12.5px; color:var(--mut); margin-top:10px; line-height:1.55;}
   .shots{display:grid; grid-template-columns:repeat(auto-fit,minmax(210px,1fr)); gap:12px; margin-top:18px;}
+  .shots.wide{grid-template-columns:repeat(auto-fit,minmax(320px,1fr));}
+  .shots.wide img{aspect-ratio:auto; height:auto; object-fit:contain;}
   .shots img{width:100%; aspect-ratio:16/10; object-fit:cover; border-radius:10px; border:1px solid var(--line); display:block;}
   .plink{
     display:inline-flex; align-items:center; gap:7px; margin-top:16px; margin-right:16px;
@@ -170,7 +172,7 @@
   }
 
   /* skills */
-  .skillGrid{display:grid; grid-template-columns:repeat(auto-fit,minmax(255px,1fr)); gap:20px;}
+  .skillGrid{display:grid; grid-template-columns:repeat(auto-fit,minmax(330px,1fr)); gap:20px;}
   .skillCard{background:var(--card); border:1px solid var(--line); border-radius:12px; padding:24px 26px;}
   .skillCard h4{font-size:12px; letter-spacing:.18em; color:var(--acc); text-transform:uppercase; font-weight:700;}
   .skillCard .tags{margin-top:14px;}
@@ -358,6 +360,30 @@
       <article class="proj">
         <div class="projTop">
           <div>
+            <h3>EduDesk AI</h3>
+            <p class="sub" data-en="Customer Service Copilot for SekolahMart &middot; team of 3, on the knowledge base, hybrid retrieval and the dashboard" data-id="Copilot Layanan Pelanggan untuk SekolahMart &middot; tim 3 orang, pada basis pengetahuan, temu balik hibrida, dan dashboard">Customer Service Copilot for SekolahMart &middot; team of 3, on the knowledge base, hybrid retrieval and the dashboard</p>
+          </div>
+          <span class="pill">Sep 2026 &mdash; present</span>
+        </div>
+        <p class="d" data-en="A support agent for a school-supplies retailer. It answers from fourteen SOP documents with citations, reads live order data through MCP tools, and refuses anything outside the store&rsquo;s domain." data-id="Agen layanan pelanggan untuk ritel perlengkapan sekolah. Menjawab dari empat belas dokumen SOP dengan sitasi, membaca data pesanan langsung lewat alat MCP, dan menolak pertanyaan di luar domain toko.">A support agent for a school-supplies retailer. It answers from fourteen SOP documents with citations, reads live order data through MCP tools, and refuses anything outside the store&rsquo;s domain.</p>
+        <ul class="bul">
+          <li data-en="Knowledge base: 14 SOP documents, 4,555 words, cut word-aware into 75 chunks averaging 538 characters, embedded with multilingual MiniLM-L12 and kept in a persistent ChromaDB collection carrying title and category metadata." data-id="Basis pengetahuan: 14 dokumen SOP, 4.555 kata, dipotong tanpa memutus kata menjadi 75 chunk rata-rata 538 karakter, di-embed dengan MiniLM-L12 multibahasa dan disimpan di koleksi ChromaDB persisten bermetadata judul dan kategori.">Knowledge base: 14 SOP documents, 4,555 words, cut word-aware into 75 chunks averaging 538 characters, embedded with multilingual MiniLM-L12 and kept in a persistent ChromaDB collection carrying title and category metadata.</li>
+          <li data-en="Hybrid retrieval scores 0.70 dense cosine against 0.30 BM25 with a category filter, in front of a normalizer that resolves chat slang, typos and synonyms before the query ever reaches the index." data-id="Temu balik hibrida menghitung 0,70 cosine dense berbanding 0,30 BM25 dengan filter kategori, di depan normalisasi yang merapikan bahasa chat, typo, dan sinonim sebelum kueri sampai ke indeks.">Hybrid retrieval scores 0.70 dense cosine against 0.30 BM25 with a category filter, in front of a normalizer that resolves chat slang, typos and synonyms before the query ever reaches the index.</li>
+          <li data-en="The out-of-domain cutoff is measured, not guessed. Across a 14-query benchmark, in-domain questions scored 0.41&ndash;0.64 and out-of-domain ones 0.17&ndash;0.30; 0.35 sits inside that gap and is the only threshold tested that accepts every in-domain query, typos and two-word questions included, while rejecting all five out-of-domain ones." data-id="Ambang penolakan di luar domain diukur, bukan ditebak. Pada benchmark 14 kueri, pertanyaan dalam domain mendapat skor 0,41&ndash;0,64 dan di luar domain 0,17&ndash;0,30; angka 0,35 berada di celah itu dan satu-satunya ambang yang diuji yang menerima seluruh kueri dalam domain, termasuk typo dan pertanyaan dua kata, sekaligus menolak kelima kueri di luar domain.">The out-of-domain cutoff is measured, not guessed. Across a 14-query benchmark, in-domain questions scored 0.41&ndash;0.64 and out-of-domain ones 0.17&ndash;0.30; 0.35 sits inside that gap and is the only threshold tested that accepts every in-domain query, typos and two-word questions included, while rejecting all five out-of-domain ones.</li>
+          <li data-en="A ReAct agent on Gemini calls three FastMCP tools over SQLite &mdash; order status, stock check, return request &mdash; and waits for a human to approve before a return is filed." data-id="Agen ReAct di atas Gemini memanggil tiga alat FastMCP terhadap SQLite &mdash; status pesanan, cek stok, pengajuan retur &mdash; dan menunggu persetujuan manusia sebelum retur diajukan.">A ReAct agent on Gemini calls three FastMCP tools over SQLite &mdash; order status, stock check, return request &mdash; and waits for a human to approve before a return is filed.</li>
+          <li data-en="The Gradio dashboard streams tokens, shows the agent&rsquo;s reasoning trace as it runs, makes every SOP citation clickable and lets the last message be edited without losing the agent&rsquo;s memory. 62 of the project&rsquo;s 85 tests cover this and the agent layer." data-id="Dashboard Gradio melakukan streaming token, menampilkan jejak penalaran agen saat berjalan, membuat setiap sitasi SOP bisa diklik, dan memungkinkan pesan terakhir disunting tanpa menghapus memori agen. 62 dari 85 tes proyek ini mencakup lapisan tersebut dan lapisan agen.">The Gradio dashboard streams tokens, shows the agent&rsquo;s reasoning trace as it runs, makes every SOP citation clickable and lets the last message be edited without losing the agent&rsquo;s memory. 62 of the project&rsquo;s 85 tests cover this and the agent layer.</li>
+        </ul>
+        <div class="shots wide">
+          <img src="img/edudesk-skenario.jpg" loading="lazy" alt="EduDesk AI home screen with eight quick scenarios and a live panel showing the model, SQLite rows, SOP chunks and MCP tools" data-en-alt="EduDesk AI home screen with eight quick scenarios and a live panel showing the model, SQLite rows, SOP chunks and MCP tools" data-id-alt="Layar awal EduDesk AI dengan delapan skenario cepat dan panel langsung berisi model, baris SQLite, chunk SOP, dan alat MCP.">
+          <img src="img/edudesk-pesanan.jpg" loading="lazy" alt="EduDesk AI answering an order-status question with a ReAct trace, an order detail card and a verified-via-MCP note" data-en-alt="EduDesk AI answering an order-status question with a ReAct trace, an order detail card and a verified-via-MCP note" data-id-alt="EduDesk AI menjawab pertanyaan status pesanan dengan jejak ReAct, kartu detail pesanan, dan catatan terverifikasi lewat MCP.">
+        </div>
+        <div class="tags"><span class="tag">Python</span><span class="tag">Gradio</span><span class="tag">ChromaDB</span><span class="tag">BM25</span><span class="tag">Sentence-Transformers</span><span class="tag">FastMCP</span><span class="tag">Gemini</span><span class="tag">SQLite</span><span class="tag">pytest</span></div>
+        <a class="plink" href="https://github.com/ImmanuelTambunan/edudesk-ai-sekolahmart" target="_blank" rel="noopener">github.com/ImmanuelTambunan/edudesk-ai-sekolahmart →</a>
+      </article>
+
+      <article class="proj">
+        <div class="projTop">
+          <div>
             <h3>SIPUS-Del</h3>
             <p class="sub" data-en="Campus Library Information &amp; Web Services System · individual project" data-id="Sistem Informasi &amp; Layanan Web Perpustakaan Kampus · proyek individu">Campus Library Information &amp; Web Services System · individual project</p>
           </div>
@@ -504,8 +530,12 @@
         <div class="tags"><span class="tag">PostgreSQL</span><span class="tag">Supabase · RLS</span><span class="tag">MySQL</span><span class="tag">SQL Server</span><span class="tag">SQLite</span><span class="tag">Redis</span><span class="tag">DynamoDB</span></div>
       </div>
       <div class="skillCard">
+        <h4 data-en="AI &amp; Retrieval" data-id="AI &amp; Temu Balik">AI &amp; Retrieval</h4>
+        <div class="tags"><span class="tag">RAG</span><span class="tag">ChromaDB</span><span class="tag">Sentence-Transformers</span><span class="tag">BM25</span><span class="tag">FastMCP</span><span class="tag">ReAct agents</span><span class="tag">Gemini API</span><span class="tag">Gradio</span></div>
+      </div>
+      <div class="skillCard">
         <h4 data-en="Tools &amp; Practice" data-id="Perkakas &amp; Praktik">Tools &amp; Practice</h4>
-        <div class="tags"><span class="tag">Git · GitHub</span><span class="tag">Docker Compose</span><span class="tag">PHPUnit</span><span class="tag">Vitest</span><span class="tag">ESLint</span><span class="tag">Postman</span><span class="tag">Trello</span><span class="tag">Figma</span></div>
+        <div class="tags"><span class="tag">Git · GitHub</span><span class="tag">Docker Compose</span><span class="tag">PHPUnit</span><span class="tag">Vitest</span><span class="tag">ESLint</span><span class="tag">Postman</span><span class="tag">pytest</span><span class="tag">Trello</span><span class="tag">Figma</span></div>
       </div>
     </div>
   </div>
