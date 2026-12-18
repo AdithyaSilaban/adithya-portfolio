@@ -149,6 +149,9 @@
     font:500 12px/1 "JetBrains Mono",monospace; color:var(--mut);
     border:1px solid var(--line); border-radius:6px; padding:7px 10px;
   }
+  .cert{margin-top:20px; max-width:470px;}
+  .cert img{width:100%; display:block; border:1px solid var(--line); border-radius:10px;}
+  .cert figcaption{font-size:12.5px; color:var(--mut); margin-top:10px; line-height:1.55;}
   .shots{display:grid; grid-template-columns:repeat(auto-fit,minmax(210px,1fr)); gap:12px; margin-top:18px;}
   .shots img{width:100%; aspect-ratio:16/10; object-fit:cover; border-radius:10px; border:1px solid var(--line); display:block;}
   .plink{
@@ -426,6 +429,10 @@
           <li data-en="Mentored incoming freshmen in C programming fundamentals during campus matriculation." data-id="Membimbing mahasiswa baru dalam dasar-dasar pemrograman C selama matrikulasi kampus.">Mentored incoming freshmen in C programming fundamentals during campus matriculation.</li>
         </ul>
         <div class="tags"><span class="tag">C</span><span class="tag">Teaching</span></div>
+        <figure class="cert">
+          <img src="img/sertifikat-matrikulasi.jpg" loading="lazy" alt="Certificate of participation as assistant for the 2025/2026 new student matriculation at Institut Teknologi Del, dated 21 August 2025." data-en-alt="Certificate of participation as assistant for the 2025/2026 new student matriculation at Institut Teknologi Del, dated 21 August 2025." data-id-alt="Sertifikat partisipasi sebagai asisten Matrikulasi Mahasiswa Baru T.A 2025/2026 di Institut Teknologi Del, tertanggal 21 Agustus 2025.">
+          <figcaption data-en="Certificate No. 086.02/ITD/Adm/WRI/AsMat/VIII/25, issued 21 August 2025. Signatures and staff ID numbers are blurred &mdash; they belong to the signatories, not to me." data-id="Sertifikat No. 086.02/ITD/Adm/WRI/AsMat/VIII/25, terbit 21 Agustus 2025. Tanda tangan dan NIP/NUPTK disamarkan &mdash; keduanya milik penanda tangan, bukan milik saya.">Certificate No. 086.02/ITD/Adm/WRI/AsMat/VIII/25, issued 21 August 2025. Signatures and staff ID numbers are blurred &mdash; they belong to the signatories, not to me.</figcaption>
+        </figure>
       </article>
     </div>
 
@@ -565,6 +572,11 @@
     for (var i = 0; i < nodes.length; i++){
       var v = nodes[i].getAttribute(l === "id" ? "data-id" : "data-en");
       if (v !== null) nodes[i].innerHTML = v;
+    }
+    var alts = document.querySelectorAll("[data-en-alt]");
+    for (var j = 0; j < alts.length; j++){
+      var a = alts[j].getAttribute(l === "id" ? "data-id-alt" : "data-en-alt");
+      if (a !== null) alts[j].setAttribute("alt", a);
     }
     root.setAttribute("lang", l === "id" ? "id" : "en");
     bEN.classList.toggle("on", l !== "id");
