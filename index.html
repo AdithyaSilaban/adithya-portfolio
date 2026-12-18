@@ -184,7 +184,11 @@
   /* skills */
   .skillGrid{display:grid; grid-template-columns:repeat(auto-fit,minmax(330px,1fr)); gap:20px;}
   .skillCard{background:var(--card); border:1px solid var(--line); border-radius:12px; padding:24px 26px;}
-  .skillCard h4{font-size:12px; letter-spacing:.18em; color:var(--acc); text-transform:uppercase; font-weight:700;}
+  .skillCard h4{
+    font-size:12px; letter-spacing:.18em; color:var(--acc); text-transform:uppercase; font-weight:700;
+    display:flex; align-items:center; gap:9px;
+  }
+  .sIco{width:17px; height:17px; flex:none;}
   .skillCard .tags{margin-top:14px;}
 
   /* contact */
@@ -271,7 +275,7 @@
           <span data-en="My CV" data-id="CV Saya">My CV</span>
         </a>
         <a class="btn" href="https://github.com/AdithyaSilaban" target="_blank" rel="noopener">
-          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.89 1.53 2.34 1.09 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.56-1.11-4.56-4.95 0-1.09.39-1.99 1.03-2.69-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.03a9.5 9.5 0 0 1 5 0c1.91-1.3 2.75-1.03 2.75-1.03.55 1.38.2 2.4.1 2.65.64.7 1.03 1.6 1.03 2.69 0 3.85-2.34 4.7-4.57 4.95.36.31.68.92.68 1.85v2.74c0 .27.18.58.69.48A10 10 0 0 0 12 2Z"/></svg>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M9.5 8 6 12l3.5 4"/><path d="M14.5 8 18 12l-3.5 4"/></svg>
           <span>GitHub</span>
         </a>
       </div>
@@ -502,23 +506,23 @@
     </div>
     <div class="skillGrid">
       <div class="skillCard">
-        <h4 data-en="Frontend" data-id="Frontend">Frontend</h4>
+        <h4><svg class="sIco" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4.5" width="18" height="15" rx="2"/><path d="M3 9h18"/><path d="M6.5 6.8h.01M9 6.8h.01"/></svg><span data-en="Frontend" data-id="Frontend">Frontend</span></h4>
         <div class="tags"><span class="tag">React 19</span><span class="tag">Next.js 16</span><span class="tag">TypeScript</span><span class="tag">Tailwind CSS 4</span><span class="tag">Vite</span><span class="tag">Recharts</span><span class="tag">Bootstrap 5</span></div>
       </div>
       <div class="skillCard">
-        <h4 data-en="Backend &amp; APIs" data-id="Backend &amp; API">Backend &amp; APIs</h4>
+        <h4><svg class="sIco" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="6.5" rx="1.6"/><rect x="3" y="13.5" width="18" height="6.5" rx="1.6"/><path d="M6.8 7.2h.01M6.8 16.7h.01"/></svg><span data-en="Backend &amp; APIs" data-id="Backend &amp; API">Backend &amp; APIs</span></h4>
         <div class="tags"><span class="tag">Go · Gin</span><span class="tag">Laravel 11/13</span><span class="tag">PHP 8.2</span><span class="tag">Node.js</span><span class="tag">Python</span><span class="tag">REST</span><span class="tag">JWT · RBAC</span><span class="tag">OpenAPI</span><span class="tag">SOAP/WSDL</span></div>
       </div>
       <div class="skillCard">
-        <h4 data-en="Databases" data-id="Basis Data">Databases</h4>
+        <h4><svg class="sIco" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="6" rx="8" ry="3"/><path d="M4 6v12c0 1.7 3.6 3 8 3s8-1.3 8-3V6"/><path d="M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></svg><span data-en="Databases" data-id="Basis Data">Databases</span></h4>
         <div class="tags"><span class="tag">PostgreSQL</span><span class="tag">Supabase · RLS</span><span class="tag">MySQL</span><span class="tag">SQL Server</span><span class="tag">SQLite</span><span class="tag">Redis</span><span class="tag">DynamoDB</span></div>
       </div>
       <div class="skillCard">
-        <h4 data-en="AI &amp; Retrieval" data-id="AI &amp; Temu Balik">AI &amp; Retrieval</h4>
+        <h4><svg class="sIco" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.2 13.7 8 18.5 9.7 13.7 11.4 12 16.2 10.3 11.4 5.5 9.7 10.3 8z"/><path d="M17.8 15.3l.7 2 2 .7-2 .7-.7 2-.7-2-2-.7 2-.7z"/></svg><span data-en="AI &amp; Retrieval" data-id="AI &amp; Temu Balik">AI &amp; Retrieval</span></h4>
         <div class="tags"><span class="tag">RAG</span><span class="tag">ChromaDB</span><span class="tag">Sentence-Transformers</span><span class="tag">BM25</span><span class="tag">FastMCP</span><span class="tag">ReAct agents</span><span class="tag">Gemini API</span><span class="tag">Gradio</span></div>
       </div>
       <div class="skillCard">
-        <h4 data-en="Tools &amp; Practice" data-id="Perkakas &amp; Praktik">Tools &amp; Practice</h4>
+        <h4><svg class="sIco" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M15.6 3.6a4.6 4.6 0 0 0-5.6 6.3L4 16a2.1 2.1 0 1 0 3 3l6.1-6a4.6 4.6 0 0 0 6.3-5.6l-2.7 2.7-2.4-.6-.6-2.4z"/></svg><span data-en="Tools &amp; Practice" data-id="Perkakas &amp; Praktik">Tools &amp; Practice</span></h4>
         <div class="tags"><span class="tag">Git · GitHub</span><span class="tag">Docker Compose</span><span class="tag">PHPUnit</span><span class="tag">Vitest</span><span class="tag">ESLint</span><span class="tag">Postman</span><span class="tag">pytest</span><span class="tag">Trello</span><span class="tag">Figma</span></div>
       </div>
     </div>
@@ -533,10 +537,22 @@
       <h2 style="margin-top:14px" data-en="Let's build something I can be held to." data-id="Mari bangun sesuatu yang bisa saya pertanggungjawabkan.">Let's build something I can be held to.</h2>
       <p data-en="Available onsite for the Semester Genap 2026/2027 internship period, and happy to walk through any repository here line by line." data-id="Tersedia untuk magang luring periode Semester Genap 2026/2027, dan dengan senang hati menelusuri repositori mana pun di sini baris demi baris.">Available onsite for the Semester Genap 2026/2027 internship period, and happy to walk through any repository here line by line.</p>
       <div class="cRow">
-        <a class="btn pri" href="mailto:adithyasilaban@gmail.com">adithyasilaban@gmail.com</a>
-        <a class="btn" href="https://wa.me/6287838007734" target="_blank" rel="noopener">+62 878-3800-7734</a>
-        <a class="btn" href="https://github.com/AdithyaSilaban" target="_blank" rel="noopener">GitHub</a>
-        <a class="btn" href="https://linkedin.com/in/adithya-silaban-0b9b2b314" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn pri" href="mailto:adithyasilaban@gmail.com">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 6.5 8.5 6 8.5-6"/></svg>
+          <span>adithyasilaban@gmail.com</span>
+        </a>
+        <a class="btn" href="https://wa.me/6287838007734" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 11.7a8.5 8.5 0 0 1-12.4 7.6L3.5 20.5l1.3-4.5A8.5 8.5 0 1 1 20.5 11.7z"/><path d="M8.8 9.2c0 3 2.3 5.3 5.2 5.3"/></svg>
+          <span>+62 878-3800-7734</span>
+        </a>
+        <a class="btn" href="https://github.com/AdithyaSilaban" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M9.5 8 6 12l3.5 4"/><path d="M14.5 8 18 12l-3.5 4"/></svg>
+          <span>GitHub</span>
+        </a>
+        <a class="btn" href="https://linkedin.com/in/adithya-silaban-0b9b2b314" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4.5" width="18" height="15" rx="2"/><circle cx="9" cy="10" r="1.9"/><path d="M6 16.2c.6-1.6 1.8-2.4 3-2.4s2.4.8 3 2.4"/><path d="M15 9.5h3.5M15 13h3.5"/></svg>
+          <span>LinkedIn</span>
+        </a>
       </div>
     </div>
   </div>
