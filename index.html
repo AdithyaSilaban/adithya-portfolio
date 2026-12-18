@@ -96,6 +96,7 @@
   .btn:hover{border-color:var(--acc);}
   .btn.pri{background:var(--acc); color:var(--accInk); border-color:var(--acc);}
   .btn svg{width:16px; height:16px;}
+  .btn .bIco{width:16px; height:16px; flex:none; display:block;}
   /* ---------- sections ---------- */
   section{padding:92px 0;}
   .secHead{display:flex; align-items:baseline; gap:16px; margin-bottom:38px; flex-wrap:wrap;}
@@ -144,7 +145,9 @@
   .tag{
     font:500 12px/1 "JetBrains Mono",monospace; color:var(--mut);
     border:1px solid var(--line); border-radius:6px; padding:7px 10px;
+    display:inline-flex; align-items:center; gap:7px;
   }
+  .tag img, .tag .tIco{width:15px; height:15px; flex:none; object-fit:contain; display:block;}
   .cert{margin-top:20px; max-width:470px;}
   .cert img{width:100%; display:block; border:1px solid var(--line); border-radius:10px;}
   .cert figcaption{font-size:12.5px; color:var(--mut); margin-top:10px; line-height:1.55;}
@@ -275,7 +278,7 @@
           <span data-en="My CV" data-id="CV Saya">My CV</span>
         </a>
         <a class="btn" href="https://github.com/AdithyaSilaban" target="_blank" rel="noopener">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M9.5 8 6 12l3.5 4"/><path d="M14.5 8 18 12l-3.5 4"/></svg>
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
           <span>GitHub</span>
         </a>
       </div>
@@ -507,23 +510,23 @@
     <div class="skillGrid">
       <div class="skillCard">
         <h4><svg class="sIco" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4.5" width="18" height="15" rx="2"/><path d="M3 9h18"/><path d="M6.5 6.8h.01M9 6.8h.01"/></svg><span data-en="Frontend" data-id="Frontend">Frontend</span></h4>
-        <div class="tags"><span class="tag">React 19</span><span class="tag">Next.js 16</span><span class="tag">TypeScript</span><span class="tag">Tailwind CSS 4</span><span class="tag">Vite</span><span class="tag">Recharts</span><span class="tag">Bootstrap 5</span></div>
+        <div class="tags"><span class="tag"><img src="img/tech/react.svg" alt="" aria-hidden="true">React 19</span><span class="tag"><svg class="tIco" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.665 21.978C16.758 23.255 14.465 24 12 24 5.377 24 0 18.623 0 12S5.377 0 12 0s12 5.377 12 12c0 3.583-1.574 6.801-4.067 9.001L9.219 7.2H7.2v9.596h1.615V9.251l9.85 12.727Zm-3.332-8.533 1.6 2.061V7.2h-1.6v6.245Z"/></svg>Next.js 16</span><span class="tag"><img src="img/tech/typescript.svg" alt="" aria-hidden="true">TypeScript</span><span class="tag"><img src="img/tech/tailwind.svg" alt="" aria-hidden="true">Tailwind CSS 4</span><span class="tag"><img src="img/tech/vite.svg" alt="" aria-hidden="true">Vite</span><span class="tag">Recharts</span><span class="tag"><img src="img/tech/bootstrap.svg" alt="" aria-hidden="true">Bootstrap 5</span></div>
       </div>
       <div class="skillCard">
         <h4><svg class="sIco" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="6.5" rx="1.6"/><rect x="3" y="13.5" width="18" height="6.5" rx="1.6"/><path d="M6.8 7.2h.01M6.8 16.7h.01"/></svg><span data-en="Backend &amp; APIs" data-id="Backend &amp; API">Backend &amp; APIs</span></h4>
-        <div class="tags"><span class="tag">Go · Gin</span><span class="tag">Laravel 11/13</span><span class="tag">PHP 8.2</span><span class="tag">Node.js</span><span class="tag">Python</span><span class="tag">REST</span><span class="tag">JWT · RBAC</span><span class="tag">OpenAPI</span><span class="tag">SOAP/WSDL</span></div>
+        <div class="tags"><span class="tag"><img src="img/tech/go.svg" alt="" aria-hidden="true">Go · Gin</span><span class="tag"><img src="img/tech/laravel.svg" alt="" aria-hidden="true">Laravel 11/13</span><span class="tag"><img src="img/tech/php.svg" alt="" aria-hidden="true">PHP 8.2</span><span class="tag"><img src="img/tech/node.svg" alt="" aria-hidden="true">Node.js</span><span class="tag"><img src="img/tech/python.svg" alt="" aria-hidden="true">Python</span><span class="tag">REST</span><span class="tag">JWT · RBAC</span><span class="tag"><img src="img/tech/swagger.svg" alt="" aria-hidden="true">OpenAPI</span><span class="tag">SOAP/WSDL</span></div>
       </div>
       <div class="skillCard">
         <h4><svg class="sIco" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="6" rx="8" ry="3"/><path d="M4 6v12c0 1.7 3.6 3 8 3s8-1.3 8-3V6"/><path d="M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></svg><span data-en="Databases" data-id="Basis Data">Databases</span></h4>
-        <div class="tags"><span class="tag">PostgreSQL</span><span class="tag">Supabase · RLS</span><span class="tag">MySQL</span><span class="tag">SQL Server</span><span class="tag">SQLite</span><span class="tag">Redis</span><span class="tag">DynamoDB</span></div>
+        <div class="tags"><span class="tag"><img src="img/tech/postgresql.svg" alt="" aria-hidden="true">PostgreSQL</span><span class="tag"><img src="img/tech/supabase.svg" alt="" aria-hidden="true">Supabase · RLS</span><span class="tag"><img src="img/tech/mysql.svg" alt="" aria-hidden="true">MySQL</span><span class="tag"><img src="img/tech/sqlserver.svg" alt="" aria-hidden="true">SQL Server</span><span class="tag"><img src="img/tech/sqlite.svg" alt="" aria-hidden="true">SQLite</span><span class="tag"><img src="img/tech/redis.svg" alt="" aria-hidden="true">Redis</span><span class="tag"><img src="img/tech/aws.svg" alt="" aria-hidden="true">DynamoDB</span></div>
       </div>
       <div class="skillCard">
         <h4><svg class="sIco" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.2 13.7 8 18.5 9.7 13.7 11.4 12 16.2 10.3 11.4 5.5 9.7 10.3 8z"/><path d="M17.8 15.3l.7 2 2 .7-2 .7-.7 2-.7-2-2-.7 2-.7z"/></svg><span data-en="AI &amp; Retrieval" data-id="AI &amp; Temu Balik">AI &amp; Retrieval</span></h4>
-        <div class="tags"><span class="tag">RAG</span><span class="tag">ChromaDB</span><span class="tag">Sentence-Transformers</span><span class="tag">BM25</span><span class="tag">FastMCP</span><span class="tag">ReAct agents</span><span class="tag">Gemini API</span><span class="tag">Gradio</span></div>
+        <div class="tags"><span class="tag">RAG</span><span class="tag">ChromaDB</span><span class="tag">Sentence-Transformers</span><span class="tag">BM25</span><span class="tag">FastMCP</span><span class="tag">ReAct agents</span><span class="tag"><img src="img/tech/gemini.svg" alt="" aria-hidden="true">Gemini API</span><span class="tag"><img src="img/tech/gradio.svg" alt="" aria-hidden="true">Gradio</span></div>
       </div>
       <div class="skillCard">
         <h4><svg class="sIco" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M15.6 3.6a4.6 4.6 0 0 0-5.6 6.3L4 16a2.1 2.1 0 1 0 3 3l6.1-6a4.6 4.6 0 0 0 6.3-5.6l-2.7 2.7-2.4-.6-.6-2.4z"/></svg><span data-en="Tools &amp; Practice" data-id="Perkakas &amp; Praktik">Tools &amp; Practice</span></h4>
-        <div class="tags"><span class="tag">Git · GitHub</span><span class="tag">Docker Compose</span><span class="tag">PHPUnit</span><span class="tag">Vitest</span><span class="tag">ESLint</span><span class="tag">Postman</span><span class="tag">pytest</span><span class="tag">Trello</span><span class="tag">Figma</span></div>
+        <div class="tags"><span class="tag"><img src="img/tech/git.svg" alt="" aria-hidden="true">Git · GitHub</span><span class="tag"><img src="img/tech/docker.svg" alt="" aria-hidden="true">Docker Compose</span><span class="tag">PHPUnit</span><span class="tag"><img src="img/tech/vitest.svg" alt="" aria-hidden="true">Vitest</span><span class="tag"><img src="img/tech/eslint.svg" alt="" aria-hidden="true">ESLint</span><span class="tag"><img src="img/tech/postman.svg" alt="" aria-hidden="true">Postman</span><span class="tag">pytest</span><span class="tag"><img src="img/tech/trello.svg" alt="" aria-hidden="true">Trello</span><span class="tag"><img src="img/tech/figma.svg" alt="" aria-hidden="true">Figma</span></div>
       </div>
     </div>
   </div>
@@ -538,19 +541,19 @@
       <p data-en="Available onsite for the Semester Genap 2026/2027 internship period, and happy to walk through any repository here line by line." data-id="Tersedia untuk magang luring periode Semester Genap 2026/2027, dan dengan senang hati menelusuri repositori mana pun di sini baris demi baris.">Available onsite for the Semester Genap 2026/2027 internship period, and happy to walk through any repository here line by line.</p>
       <div class="cRow">
         <a class="btn pri" href="mailto:adithyasilaban@gmail.com">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 6.5 8.5 6 8.5-6"/></svg>
+          <img class="bIco" src="img/tech/gmail.svg" alt="" aria-hidden="true">
           <span>adithyasilaban@gmail.com</span>
         </a>
         <a class="btn" href="https://wa.me/6287838007734" target="_blank" rel="noopener">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 11.7a8.5 8.5 0 0 1-12.4 7.6L3.5 20.5l1.3-4.5A8.5 8.5 0 1 1 20.5 11.7z"/><path d="M8.8 9.2c0 3 2.3 5.3 5.2 5.3"/></svg>
+          <img class="bIco" src="img/tech/whatsapp.svg" alt="" aria-hidden="true">
           <span>+62 878-3800-7734</span>
         </a>
         <a class="btn" href="https://github.com/AdithyaSilaban" target="_blank" rel="noopener">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M9.5 8 6 12l3.5 4"/><path d="M14.5 8 18 12l-3.5 4"/></svg>
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
           <span>GitHub</span>
         </a>
         <a class="btn" href="https://linkedin.com/in/adithya-silaban-0b9b2b314" target="_blank" rel="noopener">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4.5" width="18" height="15" rx="2"/><circle cx="9" cy="10" r="1.9"/><path d="M6 16.2c.6-1.6 1.8-2.4 3-2.4s2.4.8 3 2.4"/><path d="M15 9.5h3.5M15 13h3.5"/></svg>
+          <img class="bIco" src="img/tech/linkedin.svg" alt="" aria-hidden="true">
           <span>LinkedIn</span>
         </a>
       </div>
